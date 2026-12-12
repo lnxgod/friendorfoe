@@ -31,7 +31,11 @@ Open **Privacy → Recorders** to see supported Bluetooth recorder broadcasts fi
 
 Open **More → About** for the story behind the Android app and scanner badge. Will Hatzer and Charles Grow presented the project at DEF CON 34’s Packet Hacking Village. [Watch the talk](https://www.youtube.com/watch?v=VxlqV-vBvy4) · [About GameChangers AI](https://gamechangersai.org/about.html)
 
-For a future iPhone edition, see [which features could work on the phone and which need an external scanner](docs/iphone-feasibility.md).
+## iPhone
+
+The native iPhone app opens on **Privacy → Recorders**. Start a Bluetooth scan or try the offline Plaud example without granting permissions. Browse grouped accessories and known iBeacons, explore nearby aircraft, or connect your own scanner station for Wi-Fi findings. Each finding identifies its source. A Bluetooth match tells you a device is advertising, not whether it is recording.
+
+[Build and run the iPhone app](ios/README.md) · [Compare iPhone and Android coverage](docs/iphone-parity.md)
 
 ## What The Badge Does
 
@@ -173,6 +177,7 @@ field console.
 
 | Path | Purpose |
 |------|---------|
+| `ios/` | Native SwiftUI iPhone app, tests and offline guide index |
 | `android/` | Kotlin + Jetpack Compose app, badge console, privacy views, AR/list/map screens |
 | `new-dash/` | Compact macOS USB browser console for full-size or Lite badge; local SQLite history, formation map, and capability-gated controls |
 | `backend/` | FastAPI ingest, enrichment, dashboard, triangulation, calibration, firmware endpoints |
